@@ -31,4 +31,25 @@ Aqui está o "diário de bordo" dos comandos explorados neste laboratório:
 git config --global user.name "Seu Nome"
 git config --global user.email "seu-email@provedor.com"
 
+🪵 Ciclo de Vida Local
+git init — Inicializar o laboratório local.
+
+git status — Verificar o estado dos arquivos (Untracked, Staged, Modified).
+
+git add . — Preparar as alterações para o commit.
+
+git commit -m "mensagem" — Gravar o instantâneo (snapshot) do código com mensagens claras.
+
+🌐 Sincronização Remota
+Bash
+git remote add origin <url-do-repositorio>
+git branch -M main
+git push -u origin main
+🧠 Boas Práticas Adotadas
+Commits Atômicos: Realizar commits pequenos que resolvem apenas um problema por vez.
+
+Mensagens Claras: Escrever mensagens de commit que expliquem brevemente o que foi feito e por que foi feito.
+
+Ambiente Isolado: Uso do repositório para testes agressivos antes de aplicar os conceitos em projetos reais de desenvolvimento ou automação de testes.
+
 
